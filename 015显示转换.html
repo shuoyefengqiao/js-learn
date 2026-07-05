@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let str = '123'
+    console.log(Number(str))
+    console.log(Number('pink'))  //数字才可以转换成数字型
+    let num = prompt('请输入您的年薪：')
+    console.log(Number(num))
+    let num2 = Number(prompt('输入月薪'))
+    console.log(num2)
+    //整数
+    console.log(parseInt('12px'))
+    console.log(parseInt('12.34px'))
+    console.log(parseInt('abc12.34px')) //NaN
+    //浮点数
+    console.log(parseFloat('12px'))
+    console.log(parseFloat('12.34px'))
+    console.log(parseFloat('12.94px'))
+    console.log(parseFloat('abc12.94px'))  //NaN
+  </script>
+</body>
+</html>
