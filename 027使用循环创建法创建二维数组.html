@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let row=2,column=3;
+    //先声明一维数组
+    let arr=[];
+    //一维数组长度为row
+    for(let i=0;i<row;i++){
+      //指定一维数组中的每个元素都是一个数组
+      arr[i]=[];
+      //每个数组的长度为column
+      for(let j=0;j<column;j++){
+        //初始化二维数组的元素
+        arr[i][j]=prompt("请输入第"+(i*column+j+1)+"个数")
+      }
+    }
+    console.log(arr);
+  </script>
+</body>
+</html>
